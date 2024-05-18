@@ -1,0 +1,1 @@
+1. Should Entity properties be nullable?
