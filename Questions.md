@@ -4,3 +4,7 @@
 4. When a Member is created we create a MemberCreatedEvent and save it in the database. How do we add the MemberId to the MemberIds List in the Tennis Club? keep it as we have it now
 
 DeleteTennisClub? locked/unlocked/deleted in status
+
+
+Events auf Redis publishen -> von Redis lesen -> Read Model aufbauen -> Sicherstellen dass es gepublished wurde.
+Process wird immer aufgerufen und es entscheidet dann ob es ein Event zurück gibt oder nicht.
