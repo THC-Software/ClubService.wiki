@@ -1,3 +1,4 @@
 1. Should Entity properties be nullable?
 2. Where should the MemberLimitExceededEvent be created? Is it necessary to have a event like this as it does not affect the state of the object?
 3. We have a general Update endpoint for tennis club. How should we implement this as we did only plan to have a TennisClubSubscriptionTierChangedEvent. Should we split updating the name and the subscription tier?
+4. When a Member is created we create a MemberCreatedEvent and save it in the database. How do we add the MemberId to the MemberIds List in the Tennis Club?
