@@ -6,7 +6,7 @@ classDiagram
    class AdminEventHandler
    class MemberEventHandler
 
-   IEventHandler *-- ChainEventHandler
+   IEventHandler --- ChainEventHandler
    IEventHandler <|.. ChainEventHandler
    IEventHandler <|.. TennisClubEventHandler
    IEventHandler <|.. AdminEventHandler
