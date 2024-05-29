@@ -3,6 +3,7 @@
 3. ~We have a general Update endpoint for tennis club. How should we implement this as we did only plan to have a TennisClubSubscriptionTierChangedEvent. Should we split updating the name and the subscription tier?
 4. When a Member is created we create a MemberCreatedEvent and save it in the database. How do we add the MemberId to the MemberIds List in the Tennis Club? keep it as we have it now~
 5. With our current event count check --> What happens if we have 3 events and want to add them one after another?
+6. Can we use a concurrency token to let postgresql handle the problem for us? [https://www.npgsql.org/efcore/modeling/concurrency.html?tabs=data-annotations](https://www.npgsql.org/efcore/modeling/concurrency.html?tabs=data-annotations)
 
 DeleteTennisClub? locked/unlocked/deleted in status
 
