@@ -16,3 +16,5 @@ Process wird immer aufgerufen und es entscheidet dann ob es ein Event zurück gi
 Sending Email
 If the redisreader gets an event that triggers it to send an email do we have to check if the email was already sent because the event could arrive more than one times?
 Can we just save the ID of the events we already processed in the readside? 
+
+what happens if another service listens to our member events and builds a readside with all of the members. Now their database gets corrupted, they don't have any way of replaying the events. Is there a way to solve this or do they just have to backup the database? Or should they also save the events in a DB?
